@@ -1,0 +1,5 @@
+# Nunca subir datos ni exportaciones personales
+*.csv
+*.json
+!package.json
+.DS_Store
